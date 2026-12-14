@@ -1,0 +1,31 @@
+{
+  "name": "studio-store",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "node --env-file=.env server/index.js",
+    "dev": "vite",
+    "admin": "node --env-file=.env server/admin.js",
+    "check": "node --check server/index.js && node --check server/admin.js && node --check server/payments.js && node --check server/catalog.js && node --check server/analytics.js && node --check server/passwords.js && node --check server/notifications.js"
+  },
+  "dependencies": {
+    "@tiptap/extension-image": "^3.35.2",
+    "@tiptap/react": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "express": "^5.1.0",
+    "lucide-react": "^1.91.0",
+    "luxon": "^3.7.2",
+    "marked": "^18.4.1",
+    "mongodb": "^7.10.0",
+    "mongoose": "^9.13.4",
+    "nodemailer": "^10.6.6",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.6.0",
+    "sanitize-html": "^2.18.2",
+    "stripe": "^23.3.0",
+    "vite": "^7.0.0"
+  }
+}
